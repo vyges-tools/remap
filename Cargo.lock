@@ -100,8 +100,8 @@ checksum = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
 
 [[package]]
 name = "vyges-events"
-version = "0.1.56"
-source = "git+https://github.com/vyges-tools/events?branch=main#fbeaba52516c5a210cf37648edd1327f28596420"
+version = "0.1.57"
+source = "git+https://github.com/vyges-tools/events?branch=main#6a821f04a32071c278d50a6b4b81e76e49a1fd5e"
 dependencies = [
  "libc",
  "serde",
@@ -110,7 +110,7 @@ dependencies = [
 
 [[package]]
 name = "vyges-remap"
-version = "0.1.56"
+version = "0.1.57"
 dependencies = [
  "serde_json",
  "vyges-events",
